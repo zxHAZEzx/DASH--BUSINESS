@@ -1,0 +1,12 @@
+# Ambientes Virtuais
+.venv/
+venv/
+env/
+
+# Ficheiros de Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Base de Dados Local (Opcional, mas recomendado ignorar na nuvem)
+business.db
